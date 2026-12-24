@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:FF7043,100:FFAB76&height=200&section=header&text=VARITED&fontSize=100&fontColor=FFFFFF" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:29B6F6,100:81D4FA&height=200&section=header&text=VARITED&fontSize=100&fontColor=FFFFFF" />
 
 This a team of 3 in the [SyntaxHacks Hackathon](https://www.syntaxhacks.org/) aiming to win.
 
